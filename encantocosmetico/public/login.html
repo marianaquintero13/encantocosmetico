@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Encanto Cosmético</title>
+    <link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <a href="main.html" class="logo">
+            <div class="logo-icon">
+                <img src="../public/assets/logo.png">
+            </div>
+            Encanto Cosmético
+        </a>
+        <nav>
+            <a href="main.html">Inicio</a>
+        </nav>
+        <div class="header-icons">
+            <button class="icon-btn">🔍</button>
+            <a href="register.html" class="auth-btn">Registrarse</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="form-card">
+            <a href="main.html" class="back-link">← Volver al inicio</a>
+            
+            <div class="logo-container">
+                <div class="logo-icon">🌸</div>
+                <h1 class="brand-name">Encanto Cosmético</h1>
+            </div>
+
+            <h2 class="form-title">Iniciar Sesión</h2>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="loginEmail">Correo Electrónico</label>
+                    <input type="email" id="loginEmail" name="email" required placeholder="tu@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="loginPassword">Contraseña</label>
+                    <input type="password" id="loginPassword" name="password" required placeholder="••••••••">
+                </div>
+
+                <div class="form-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="remember">
+                        <span>Recordarme</span>
+                    </label>
+                    <a href="#" class="forgot-link">¿Olvidaste tu contraseña?</a>
+                </div>
+                
+                <button type="submit" class="submit-btn">Iniciar Sesión</button>
+            </form>
+
+            <div class="form-footer">
+                <p>¿No tienes cuenta? <a href="register.html">Regístrate aquí</a></p>
+            </div>
+
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">✨</div>
+                <h3>¡Bienvenida de nuevo!</h3>
+                <p>Has iniciado sesión exitosamente</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

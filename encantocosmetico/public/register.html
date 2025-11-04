@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrarse - Encanto Cosmético</title>
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+     <!-- Header -->
+    <header class="main-header">
+        <a href="main.html" class="logo">
+            <div class="logo-icon">
+                <img src="../public/assets/logo.png">
+            </div>
+            Encanto Cosmético
+        </a>
+        <nav>
+            <a href="main.html">Inicio</a>
+        </nav>
+        <div class="header-icons">
+            <button class="icon-btn">🔍</button>
+            <a href="login.html" class="auth-btn secondary">Iniciar Sesión</a>
+        </div>
+    </header>
+    <div class="container">
+        <div class="form-card">
+            <a href="main.html" class="back-link">← Volver al inicio</a>
+            
+            <div class="logo-container">
+                <div class="logo-icon">🌸</div>
+                <h1 class="brand-name">Encanto Cosmético</h1>
+            </div>
+
+            <h2 class="form-title">Crear Cuenta</h2>
+            
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="registerName">Nombre Completo</label>
+                    <input type="text" id="registerName" name="name" required placeholder="Tu nombre">
+                </div>
+
+                <div class="form-group">
+                    <label for="registerEmail">Correo Electrónico</label>
+                    <input type="email" id="registerEmail" name="email" required placeholder="tu@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="registerPassword">Contraseña</label>
+                    <input type="password" id="registerPassword" name="password" required placeholder="••••••••" minlength="6">
+                    <small class="form-hint">Mínimo 6 caracteres</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="registerConfirmPassword">Confirmar Contraseña</label>
+                    <input type="password" id="registerConfirmPassword" name="confirmPassword" required placeholder="••••••••" minlength="6">
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="terms" required>
+                        <span>Acepto los <a href="#">términos y condiciones</a></span>
+                    </label>
+                </div>
+                
+                <button type="submit" class="submit-btn">Crear Cuenta</button>
+            </form>
+
+            <div class="form-footer">
+                <p>¿Ya tienes cuenta? <a href="login.html">Inicia sesión aquí</a></p>
+            </div>
+
+            <div class="success-message" id="successMessage">
+                <div class="success-icon">🎉</div>
+                <h3>¡Registro Exitoso!</h3>
+                <p>Tu cuenta ha sido creada correctamente</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skincare - Encanto Cosmético</title>
+    <!-- Importar fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/main.css"> <!-- Estilos del header -->
+    <link rel="stylesheet" href="css/skincare.css"> <!-- Estilos específicos de skincare -->
+</head>
+<body>
+   <!-- Header -->
+    <header class="main-header">
+        <a href="main.html" class="logo">
+            <div class="logo-icon">
+                <img src="../public/assets/logo.png">
+            </div>
+            Encanto Cosmético
+        </a>
+        <nav id="mainNav">
+            <a href="main.html">Inicio</a>
+            <!-- Estos enlaces solo se mostrarán si hay sesión activa -->
+            <a href="menstruacion.html" class="auth-required" style="display: none;">Menstruación</a>
+            <a href="skincare.html" class="auth-required" style="display: none;">Skincare</a>
+            <a href="maquillaje.html" class="auth-required" style="display: none;">Maquillaje</a>
+            <a href="foro2.html" class="auth-required" style="display: none;">Foro</a>
+
+        </nav>
+        <div class="header-icons">
+            <button class="icon-btn">🔍</button>
+            <!-- Botones para usuarios NO autenticados -->
+            <a href="login.html" class="auth-btn secondary no-auth" id="loginBtn">Iniciar Sesión</a>
+            <a href="register.html" class="auth-btn no-auth" id="registerBtn">Registrarse</a>
+            <!-- Botón para usuarios autenticados -->
+            <a href="#" class="auth-btn auth-required" id="logoutBtn" style="display: none;" onclick="logout(event)">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <!-- ========================================
+         FLORES FLOTANTES DECORATIVAS
+         ======================================== -->
+    <div class="floating-flower flower-1">🌸</div>
+    <div class="floating-flower flower-2">🌺</div>
+    <div class="floating-flower flower-3">🌸</div>
+    <div class="floating-flower flower-4">🌺</div>
+    <div class="floating-flower flower-5">🌸</div>
+    <div class="floating-flower flower-6">🌺</div>
+
+    <!-- Contenedor de corazones animados -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- ========================================
+         CONTENEDOR PRINCIPAL
+         ======================================== -->
+    <div class="container">
+        <!-- Decoraciones en las esquinas -->
+        <div class="corner-decoration top-left">🌸</div>
+        <div class="corner-decoration top-right">💕</div>
+        <div class="corner-decoration bottom-left">✨</div>
+        <div class="corner-decoration bottom-right">🌺</div>
+
+        <!-- ========================================
+             SECCIÓN 1: LIMPIADORES
+             ======================================== -->
+        <div class="section">
+            <h1 class="title">Limpiadores</h1>
+            
+            <!-- Texto introductorio -->
+            <p class="intro-text">
+                El skincare es clave para proteger y mantener la salud de la piel. Para lograrlo, es fundamental seguir una rutina diaria adecuada al tipo de piel, usar los productos correctos y adoptar hábitos de vida saludables como una buena alimentación, evitar el tabaco, usar protector solar y controlar el estrés.
+            </p>
+
+            <h2 class="subtitle">Recomendados de skincare</h2>
+
+            <!-- Grid de productos -->
+            <div class="products-grid">
+                <!-- Producto 1: Ducray Keracnyl -->
+                <div class="product-card" data-product="1">
+                    <div class="product-image-container">
+                        <img src="../public/assets/ducray.jpg">
+                    </div>
+                    <h3 class="product-name">Keracnyl Gel Limpiador</h3>
+                    <p class="product-brand">Ducray</p>
+                    <!-- Sistema de calificación por estrellas -->
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Gel limpiador purificante para pieles grasas y con tendencia acneica.
+                    </p>
+                </div>
+
+                <!-- Producto 2: Bioderma Sensibio -->
+                <div class="product-card" data-product="2">
+                    <div class="product-image-container">
+                        <img src="../public/assets/bioderma.jpg">
+                    </div>
+                    <h3 class="product-name">Sensibio H2O</h3>
+                    <p class="product-brand">Bioderma</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Agua micelar desmaquillante para pieles sensibles.
+                    </p>
+                </div>
+
+                <!-- Producto 3: CeraVe Limpiador -->
+                <div class="product-card" data-product="3">
+                    <div class="product-image-container">
+                        <img src="../public/assets/cerave.jpg">
+                    </div>
+                    <h3 class="product-name">Limpiador Hidratante</h3>
+                    <p class="product-brand">CeraVe</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Limpiador facial con ceramidas y ácido hialurónico.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Separador visual -->
+        <div class="divider"></div>
+
+        <!-- ========================================
+             SECCIÓN 2: HIDRATANTES
+             ======================================== -->
+        <div class="section">
+            <h1 class="title">Hidratantes</h1>
+            
+            <p class="intro-text">
+                El skincare es clave para proteger y mantener la salud de la piel. Para lograrlo, es fundamental seguir una rutina diaria adecuada al tipo de piel, usar los productos correctos y adoptar hábitos de vida saludables como una buena alimentación, evitar el tabaco, usar protector solar y controlar el estrés.
+            </p>
+
+            <h2 class="subtitle">Recomendados de skincare</h2>
+
+            <div class="products-grid">
+                <!-- Producto 4: CeraVe Hidratante -->
+                <div class="product-card" data-product="4">
+                    <div class="product-image-container">
+                        <img src="../public/assets/hidratantee.jpg">
+                    </div>
+                    <h3 class="product-name">Crema Hidratante Facial</h3>
+                    <p class="product-brand">CeraVe</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Crema hidratante con ceramidas y ácido hialurónico.
+                    </p>
+                </div>
+
+                <!-- Producto 5: Neutrogena Hydro Boost -->
+                <div class="product-card" data-product="5">
+                    <div class="product-image-container">
+                        <img src="../public/assets/neutrogena.jpg">
+                    </div>
+                    <h3 class="product-name">Hydro Boost Water Gel</h3>
+                    <p class="product-brand">Neutrogena</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Gel-crema ultra ligero con ácido hialurónico.
+                    </p>
+                </div>
+
+                <!-- Producto 6: Avène Hydrance -->
+                <div class="product-card" data-product="6">
+                    <div class="product-image-container">
+                        <img src="../public/assets/avene.jpg">
+                    </div>
+                    <h3 class="product-name">Hydrance UV Ligera</h3>
+                    <p class="product-brand">Avène</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Emulsión hidratante con protección solar SPF 30.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- ========================================
+             SECCIÓN 3: MASCARILLAS
+             ======================================== -->
+        <div class="section">
+            <h1 class="title">Mascarillas</h1>
+            
+            <p class="intro-text">
+                El skincare es clave para proteger y mantener la salud de la piel. Para lograrlo, es fundamental seguir una rutina diaria adecuada al tipo de piel, usar los productos correctos y adoptar hábitos de vida saludables como una buena alimentación, evitar el tabaco, usar protector solar y controlar el estrés.
+            </p>
+
+            <h2 class="subtitle">Recomendados de skincare</h2>
+
+            <div class="products-grid">
+                <!-- Producto 7: Genomask -->
+                <div class="product-card" data-product="7">
+                    <div class="product-image-container">
+                        <img src="../public/assets/genomas.jpg">
+                    </div>
+                    <h3 class="product-name">Mascarilla Revitalizante</h3>
+                    <p class="product-brand">Genomask</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Mascarilla facial intensiva que revitaliza la piel.
+                    </p>
+                </div>
+
+                <!-- Producto 8: Acnelan -->
+                <div class="product-card" data-product="8">
+                    <div class="product-image-container">
+                        <img src="../public/assets/acnelan.jpg">
+                    </div>
+                    <h3 class="product-name">Mascarilla Purificante</h3>
+                    <p class="product-brand">Acnelan</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Tratamiento intensivo para pieles con acné.
+                    </p>
+                </div>
+
+                <!-- Producto 9: Sulwhasoo -->
+                <div class="product-card" data-product="9">
+                    <div class="product-image-container">
+                        <img src="../public/assets/sulwason.jpg">
+                    </div>
+                    <h3 class="product-name">Overnight Vitalizing Mask</h3>
+                    <p class="product-brand">Sulwhasoo</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Mascarilla de noche que rejuvenece la piel.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mensaje final inspirador -->
+        <div class="footer-message">
+             Cuida tu piel con amor y dedicación, ella es el reflejo de tu bienestar interior 
+        </div>
+    </div>
+
+    <!-- ========================================
+         SCRIPTS DE JAVASCRIPT
+         ======================================== -->
+    <!-- Script para funcionalidad de calificaciones y efectos -->
+    <script src="js/skincare.js"></script>
+    <!-- Script para funcionalidad del header (menú usuario, etc.) -->
+    <script src="js/main.js"></script>
+</body>
+</html>

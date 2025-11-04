@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encanto Cosmético - Belleza y Estilo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <a href="main.html" class="logo">
+            <div class="logo-icon">
+                <img src="../public/assets/logo.png">
+            </div>
+            Encanto Cosmético
+        </a>
+        <nav id="mainNav">
+            <a href="main.html">Inicio</a>
+            <!-- Estos enlaces solo se mostrarán si hay sesión activa -->
+            <a href="menstruacion.html" class="auth-required" style="display: none;">Menstruación</a>
+            <a href="skincare.html" class="auth-required" style="display: none;">Skincare</a>
+            <a href="maquillaje.html" class="auth-required" style="display: none;">Maquillaje</a>
+            <a href="foro2.html" class="auth-required" style="display: none;">Foro</a>
+
+        </nav>
+        <div class="header-icons">
+            <button class="icon-btn">🔍</button>
+            <!-- Botones para usuarios NO autenticados -->
+            <a href="login.html" class="auth-btn secondary no-auth" id="loginBtn">Iniciar Sesión</a>
+            <a href="register.html" class="auth-btn no-auth" id="registerBtn">Registrarse</a>
+            <!-- Botón para usuarios autenticados -->
+            <a href="#" class="auth-btn auth-required" id="logoutBtn" style="display: none;" onclick="logout(event)">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-sparkle"></div>
+            <h1 class="hero-title">Descubre tu Belleza Interior</h1>
+            <p class="hero-subtitle">Bienvenida a Encanto Cosmético</p>
+            <p class="hero-message">Donde cada mujer encuentra su brillo único. Explora, aprende y enamórate de ti misma.</p>
+            <div class="hero-cta">
+                <button class="cta-button" onclick="document.querySelector('.categories-section').scrollIntoView({behavior: 'smooth'})">
+                    Explorar Categorías 💄
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section">
+        <h2 class="section-title">Categorías</h2>
+        <div class="carousel-container">
+            <button class="carousel-btn prev" onclick="moveCarousel(-1)">‹</button>
+            <div class="carousel" id="carousel">
+                <div class="category-card" onclick="location.href='menstruacion.html'">
+                    <img src="../public/assets/menstruacion.jpg"> 
+                    <div class="category-overlay">
+                        <h3 class="category-title">Menstruación</h3>
+                    </div>
+                </div>
+
+                <div class="category-card" onclick="location.href='maquillaje.html'">
+                    <img src="../public/assets/makeup.jpg"> 
+                    <div class="category-overlay">
+                        <h3 class="category-title">Maquillaje</h3>
+                    </div>
+                </div>
+                <div class="category-card" onclick="location.href='skincare.html'">
+                    <img src="../public/assets/maquillajee.jpg">
+                    <div class="category-overlay">
+                        <h3 class="category-title">Skincare</h3>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn next" onclick="moveCarousel(1)">›</button>
+        </div>
+    </section>
+
+    <!-- Inspirational Banner -->
+    <section class="inspiration-banner">
+        <div class="sparkles">
+            <div class="sparkle" style="top: 10%; left: 10%;">✨</div>
+            <div class="sparkle" style="top: 20%; right: 15%;">✨</div>
+            <div class="sparkle" style="bottom: 15%; left: 20%;">✨</div>
+            <div class="sparkle" style="bottom: 25%; right: 10%;">✨</div>
+        </div>
+        <div class="bow-icon">🎀</div>
+        <div class="inspiration-text">
+            <p>En Encanto Cosmético soñamos con que puedas identificarte y expresar esa parte femenina más arriesgada que llevas dentro. Atrévete a hacer eso que te cuesta, sacar tu brillo interior e irradiar todo eso que eres.</p>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section class="collection-section">
+        <h2 class="section-title">New Collection</h2>
+        <p style="text-align: center; font-size: 1.1rem; max-width: 700px; margin: 0 auto 3rem; color: var(--dark-text); line-height: 1.6;">
+            Descubre nuestra última colección con productos cuidadosamente seleccionados para realzar tu belleza natural. Cada pieza ha sido elegida pensando en ti.
+        </p>
+        <div class="collection-grid">
+            <div class="collection-item">
+                <img src="../public/assets/som.jpg">
+                <div class="collection-item-info">
+                    <h3 class="collection-item-title">Paleta de Sombras</h3>
+                    <p class="collection-item-description">Colores vibrantes y duraderos para crear looks increíbles</p>
+                </div>
+            </div>
+            <div class="collection-item">
+                <img src="../public/assets/facial.jpg">
+                <div class="collection-item-info">
+                    <h3 class="collection-item-title">Kit de Cuidado Facial</h3>
+                    <p class="collection-item-description">Rutina completa para una piel radiante y saludable</p>
+                </div>
+            </div>
+            <div class="collection-item">
+                <img src="../public/assets/broch.jpg">
+                <div class="collection-item-info">
+                    <h3 class="collection-item-title">Set de Brochas</h3>
+                    <p class="collection-item-description">Aplicación profesional para un acabado perfecto</p>
+                </div>
+            </div>
+
+            <div class="collection-item">
+                <img src="../public/assets/labial.jpg">
+                <div class="collection-item-info">
+                    <h3 class="collection-item-title">Labiales de Larga Duración</h3>
+                    <p class="collection-item-description">Color intenso que dura todo el día</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>encantocosmetico@gmail.com</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <!-- WhatsApp: Cambia 573001234567 por tu número real -->
+                    <a href="https://wa.me/573043038376" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+                        <img src="../public/assets/wpp.jpg" alt="WhatsApp">
+                    </a>
+                    <!-- Instagram: Cambia encantocosmetico por tu usuario -->
+                    <a href="https://www.instagram.com/encantocosmetico" target="_blank" rel="noopener noreferrer" title="Instagram">
+                        <img src="../public/assets/instagramm.jpg" alt="Instagram">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Conócenos</h3>
+                <p>¡Hola! Somos Mariana y Valentina, las creadoras de Encanto Cosmético.
+Este proyecto nació del deseo de compartir información clara, confiable y cercana sobre el cuidado personal, el maquillaje y la salud femenina. Queremos que cada mujer se sienta segura, representada y acompañada al elegir los productos que usa día a día.
+
+Creemos que el autocuidado no se trata solo de belleza, sino también de bienestar, confianza y amor propio. Por eso, diseñamos esta plataforma para que puedas informarte, opinar, calificar productos y ser parte de una comunidad donde todas aprendemos y crecemos juntas.
+
+Bienvenida a Encanto Cosmético, un espacio hecho por mujeres y para mujeres 🌸</p>    
+            <img src="../public/assets/image.jpg">
+            </div>
+        </div>
+        <p>&copy; 2025 Encanto Cosmético. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

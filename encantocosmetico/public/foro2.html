@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foro - Encanto Cosmético</title>
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Estilos globales y del foro -->
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/foro2.css">
+</head>
+
+<body>
+    <!-- ========================================
+         HEADER GLOBAL
+         ======================================== -->
+    <header class="main-header">
+        <a href="main.html" class="logo">
+            <div class="logo-icon">
+                <img src="../public/assets/logo.png" alt="Logo Encanto Cosmético">
+            </div>
+            Encanto Cosmético
+        </a>
+
+        <nav id="mainNav">
+            <a href="main.html">Inicio</a>
+            <a href="menstruacion.html" class="auth-required" style="display: none;">Menstruación</a>
+            <a href="skincare.html" class="auth-required" style="display: none;">Skincare</a>
+            <a href="maquillaje.html" class="auth-required" style="display: none;">Maquillaje</a>
+            <a href="foro2.html" class="auth-required" style="display: none;">Foro</a>
+        </nav>
+
+        <div class="header-icons">
+            <button class="icon-btn">🔍</button>
+            <a href="login.html" class="auth-btn secondary no-auth">Iniciar Sesión</a>
+            <a href="register.html" class="auth-btn no-auth">Registrarse</a>
+            <a href="#" class="auth-btn auth-required" id="logoutBtn" style="display: none;" onclick="logout(event)">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <!-- ========================================
+         SECCIÓN HERO
+         ======================================== -->
+    <section class="hero">
+        <h1 class="hero-title">💬 Comunidad de Belleza</h1>
+        <p class="hero-subtitle">
+            Comparte consejos, experiencias y descubre nuevos secretos de belleza.
+        </p>
+    </section>
+
+    <!-- ========================================
+         CONTENIDO PRINCIPAL
+         ======================================== -->
+    <main class="container">
+        <!-- ========================================
+             BARRA LATERAL
+             ======================================== -->
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h3>📊 Estadísticas</h3>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">1,234</span>
+                        <span class="stat-label">Miembros</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">856</span>
+                        <span class="stat-label">Temas</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">3,421</span>
+                        <span class="stat-label">Respuestas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>🗞️ Temas Populares</h3>
+                <div class="popular-topics">
+                    <a href="#" class="topic-tag">#Skincare</a>
+                    <a href="#" class="topic-tag">#MaquillajeNatural</a>
+                    <a href="#" class="topic-tag">#RutinaMatutina</a>
+                    <a href="#" class="topic-tag">#ProductosRecomendados</a>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3>📌 Reglas del Foro</h3>
+                <ul class="rules-list">
+                    <li>Sé respetuosa y amable.</li>
+                    <li>No spam ni publicidad.</li>
+                    <li>Comparte información verificada.</li>
+                    <li>Reporta contenido inapropiado.</li>
+                </ul>
+            </div>
+        </aside>
+
+        <!-- ========================================
+             CONTENIDO DEL FORO
+             ======================================== -->
+        <section class="forum-content">
+            <!-- Crear nuevo tema -->
+            <div class="new-post-card">
+                <h2> Crear Nuevo Tema</h2>
+                <form id="newPostForm" class="new-post-form">
+                    <div class="form-group">
+                        <label for="postTitle">Título del tema</label>
+                        <input type="text" id="postTitle" placeholder="¿De qué quieres hablar?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="postCategory">Categoría</label>
+                        <select id="postCategory" required>
+                            <option value="">Selecciona una categoría</option>
+                            <option value="skincare">Skincare</option>
+                            <option value="maquillaje">Maquillaje</option>
+                            <option value="menstruacion">Menstruación</option>
+                            <option value="general">General</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="postContent">Contenido</label>
+                        <textarea id="postContent" rows="5" placeholder="Comparte tu pregunta, consejo o experiencia..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Publicar Tema</button>
+                </form>
+            </div>
+
+            <!-- Filtros -->
+            <div class="filter-bar">
+                <div class="filter-options">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="skincare">Skincare</button>
+                    <button class="filter-btn" data-filter="maquillaje">Maquillaje</button>
+                    <button class="filter-btn" data-filter="menstruacion">Menstruación</button>
+                </div>
+                <select class="sort-select">
+                    <option value="recent">Más recientes</option>
+                    <option value="popular">Más populares</option>
+                    <option value="answered">Más respondidos</option>
+                </select>
+            </div>
+
+            <!-- Lista de publicaciones -->
+            <div class="posts-list" id="postsList">
+                <!-- Publicación 1 -->
+                <article class="post-card">
+                    <div class="post-header">
+                        <div class="user-info">
+                            <div class="user-avatar">A</div>
+                            <div class="user-details">
+                                <span class="user-name">Ana Rodríguez</span>
+                                <span class="post-time">Hace 2 horas</span>
+                            </div>
+                        </div>
+                        <span class="category-badge skincare">Skincare</span>
+                    </div>
+
+                    <div class="post-body">
+                        <h3 class="post-title">¿Cuál es la mejor crema hidratante para piel grasa?</h3>
+                        <p class="post-excerpt">
+                            He probado varias cremas, pero siempre me dejan la cara brillante. 
+                            Busco algo que hidrate sin engrasar. ¿Qué productos me recomiendan?
+                        </p>
+                    </div>
+
+                    <div class="post-footer">
+                        <button class="action-btn">💬 12 respuestas</button>
+                        <button class="action-btn">🤍 24 me gusta</button>
+                        <button class="action-btn">🔖 Guardar</button>
+                    </div>
+                </article>
+
+                <!-- Publicación 2 -->
+                <article class="post-card">
+                    <div class="post-header">
+                        <div class="user-info">
+                            <div class="user-avatar">S</div>
+                            <div class="user-details">
+                                <span class="user-name">Sofía García</span>
+                                <span class="post-time">Hace 5 horas</span>
+                            </div>
+                        </div>
+                        <span class="category-badge maquillaje">Maquillaje</span>
+                    </div>
+
+                    <div class="post-body">
+                        <h3 class="post-title">Consejos para maquillaje natural en la universidad</h3>
+                        <p class="post-excerpt">
+                            Necesito un look rápido y sencillo para el día a día. No quiero verme muy maquillada, 
+                            solo resaltar un poco. ¿Qué productos básicos me recomiendan?
+                        </p>
+                    </div>
+
+                    <div class="post-footer">
+                        <button class="action-btn">💬 8 respuestas</button>
+                        <button class="action-btn">🤍 18 me gusta</button>
+                        <button class="action-btn">🔖 Guardar</button>
+                    </div>
+                </article>
+
+                <!-- Publicación 3 -->
+                <article class="post-card">
+                    <div class="post-header">
+                        <div class="user-info">
+                            <div class="user-avatar">L</div>
+                            <div class="user-details">
+                                <span class="user-name">Laura Martínez</span>
+                                <span class="post-time">Hace 2 días</span>
+                            </div>
+                        </div>
+                        <span class="category-badge skincare">Skincare</span>
+                    </div>
+
+                    <div class="post-body">
+                        <h3 class="post-title">Mi rutina de skincare coreana paso a paso 🇰🇷</h3>
+                        <p class="post-excerpt">
+                            Llevo 6 meses siguiendo una rutina coreana de 10 pasos y los resultados han sido increíbles. 
+                            Les comparto mi experiencia y los productos que uso...
+                        </p>
+                    </div>
+
+                    <div class="post-footer">
+                        <button class="action-btn">💬 45 respuestas</button>
+                        <button class="action-btn">🤍 89 me gusta</button>
+                        <button class="action-btn">🔖 Guardar</button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Paginación -->
+            <div class="pagination">
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <span class="page-dots">...</span>
+                <button class="page-btn">10</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>info@encantocosmetico.com</p>
+                <p>+57 300 123 4567</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-icons">
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    
+                </div>
+            </div>
+
+        </div>
+        <p>&copy; 2025 Encanto Cosmético. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- ========================================
+         SCRIPTS
+         ======================================== -->
+    <script src="js/foro2.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquillaje - Encanto Cosmético</title>
+
+    <!-- Estilos globales -->
+    <link rel="stylesheet" href="css/global.css">
+    <!-- Estilos específicos de maquillaje -->
+    <link rel="stylesheet" href="css/maquillaje.css">
+
+    <!-- Fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ========================================
+         HEADER GLOBAL
+         ======================================== -->
+    <header class="main-header">
+        <a href="main.html" class="logo">
+            <div class="logo-icon">
+                <img src="../public/assets/logo.png" alt="Logo Encanto Cosmético">
+            </div>
+            Encanto Cosmético
+        </a>
+
+        <nav id="mainNav">
+            <a href="main.html">Inicio</a>
+            <a href="menstruacion.html" class="auth-required" style="display: none;">Menstruación</a>
+            <a href="skincare.html" class="auth-required" style="display: none;">Skincare</a>
+            <a href="maquillaje.html" class="auth-required" style="display: none;">Maquillaje</a>
+            <a href="foro2.html" class="auth-required" style="display: none;">Foro</a>
+        </nav>
+
+        <div class="header-icons">
+            <button class="icon-btn">🔍</button>
+            <a href="login.html" class="auth-btn secondary no-auth">Iniciar Sesión</a>
+            <a href="register.html" class="auth-btn no-auth">Registrarse</a>
+            <a href="#" class="auth-btn auth-required" id="logoutBtn" style="display: none;" onclick="logout(event)">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <!-- ========================================
+         FLORES FLOTANTES
+         ======================================== -->
+    <div class="floating-flower flower-1">🌸</div>
+    <div class="floating-flower flower-2">🌺</div>
+    <div class="floating-flower flower-3">🌸</div>
+    <div class="floating-flower flower-4">🌺</div>
+    <div class="floating-flower flower-5">🌸</div>
+    <div class="floating-flower flower-6">🌺</div>
+
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- ========================================
+         CONTENIDO PRINCIPAL
+         ======================================== -->
+    <div class="container">
+        <div class="corner-decoration top-left">🌸</div>
+        <div class="corner-decoration top-right">💕</div>
+        <div class="corner-decoration bottom-left">✨</div>
+        <div class="corner-decoration bottom-right">🌺</div>
+
+        <!-- SECCIÓN 1: BASES -->
+        <div class="section">
+            <h1 class="title">Bases</h1>
+            <p class="intro-text">
+                El maquillaje en el colegio puede ser una forma de expresión personal y de confianza, 
+                pero también es importante mantener un equilibrio entre la naturalidad y el autocuidado. 
+                La clave está en usar productos ligeros que resalten la belleza sin exagerar.
+            </p>
+
+            <h2 class="subtitle">Recomendados de maquillaje</h2>
+
+            <div class="products-grid">
+                <!-- Producto 1 -->
+                <div class="product-card" data-product="10">
+                    <div class="product-image-container">
+                        <img src="../public/assets/basess.jpg">
+                    </div>
+                    <h3 class="product-name">Base Líquida HD</h3>
+                    <p class="product-brand">Maybelline</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Base de cobertura media a completa con acabado natural y textura ligera.
+                    </p>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="product-card" data-product="11">
+                    <div class="product-image-container">
+                        <img src="../public/assets/basesss.jpg">
+                    </div>
+                    <h3 class="product-name">Mineral Foundation</h3>
+                    <p class="product-brand">bareMinerals</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Base mineral ligera con acabado mate natural, ideal para pieles sensibles.
+                    </p>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="product-card" data-product="12">
+                    <div class="product-image-container">
+                        <img src="../public/assets/bass.jpg">
+                    </div>
+                    <h3 class="product-name">Cushion Compact</h3>
+                    <p class="product-brand">MISSHA</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Base con cobertura ligera y acabado luminoso. Contiene protección solar SPF 50+.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SECCIÓN 2: CORRECTORES -->
+        <div class="section">
+            <h1 class="title">Correctores</h1>
+            <p class="intro-text">
+                Un buen corrector puede iluminar el rostro y disimular pequeñas imperfecciones. 
+                Escoge tonos cercanos a tu piel para un acabado natural y fresco.
+            </p>
+
+            <h2 class="subtitle">Recomendados de maquillaje</h2>
+
+            <div class="products-grid">
+                <!-- Producto 4 -->
+                <div class="product-card" data-product="13">
+                    <div class="product-image-container">
+                        <img src="../public/assets/correctorr.jpg"> 
+                    </div>
+                    <h3 class="product-name">Shape Tape Corrector</h3>
+                    <p class="product-brand">Tarte</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Corrector de alta cobertura ideal para cubrir ojeras y manchas.
+                    </p>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="product-card" data-product="14">
+                    <div class="product-image-container">
+                        <img src="../public/assets/nars.jpg">
+                    </div>
+                    <h3 class="product-name">Radiant Creamy Corrector</h3>
+                    <p class="product-brand">NARS</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Textura cremosa y acabado luminoso para un aspecto descansado.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mensaje final -->
+        <div class="footer-message">
+             La belleza comienza en la confianza. Exprésate con libertad y brillo natural. 
+        </div>
+    </div>
+
+    <!-- ========================================
+         SCRIPTS
+         ======================================== -->
+    <script src="js/maquillaje.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

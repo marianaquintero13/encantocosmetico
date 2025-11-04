@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos de Menstruación</title>
+    <link rel="stylesheet" href="css/menstruacion.css">
+</head>
+<body>
+     <!-- ========================================
+         HEADER GLOBAL
+         ======================================== -->
+    <header class="main-header">
+        <a href="main.html" class="logo">
+            <div class="logo-icon">
+                <img src="../public/assets/logo.png" alt="Logo Encanto Cosmético">
+            </div>
+            Encanto Cosmético
+        </a>
+
+        <nav id="mainNav">
+            <a href="main.html">Inicio</a>
+            <a href="menstruacion.html" class="auth-required" style="display: none;">Menstruación</a>
+            <a href="skincare.html" class="auth-required" style="display: none;">Skincare</a>
+            <a href="maquillaje.html" class="auth-required" style="display: none;">Maquillaje</a>
+            <a href="foro2.html" class="auth-required" style="display: none;">Foro</a>
+        </nav>
+
+        <div class="header-icons">
+            <button class="icon-btn">🔍</button>
+            <a href="login.html" class="auth-btn secondary no-auth">Iniciar Sesión</a>
+            <a href="register.html" class="auth-btn no-auth">Registrarse</a>
+            <a href="#" class="auth-btn auth-required" id="logoutBtn" style="display: none;" onclick="logout(event)">Cerrar Sesión</a>
+        </div>
+    </header>
+
+    <div class="floating-flower flower-1">🌸</div>
+    <div class="floating-flower flower-2">🌺</div>
+    <div class="floating-flower flower-3">🌸</div>
+    <div class="floating-flower flower-4">🌺</div>
+    <div class="floating-flower flower-5">🌸</div>
+    <div class="floating-flower flower-6">🌺</div>
+
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <div class="container">
+        <div class="corner-decoration top-left">🌸</div>
+        <div class="corner-decoration top-right">💕</div>
+        <div class="corner-decoration bottom-left">✨</div>
+        <div class="corner-decoration bottom-right">🌺</div>
+
+        <!-- SECCIÓN 1: TOALLAS -->
+        <div class="section">
+            <h1 class="title">Toallas</h1>
+            
+            <p class="intro-text">
+                La menstruación es un proceso natural del ciclo reproductivo femenino, que ocurre cuando el revestimiento del útero se desprende y se expulsa a través de la vagina. Comienza en la pubertad y termina alrededor de la menopausia, siendo una señal de que no ha habido embarazo y preparando el cuerpo para uno en cada ciclo.
+            </p>
+
+            <h2 class="subtitle">Recomendados de Menstruación</h2>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="1">
+                    <div class="product-image-container">
+                        <img src="../public/assets/nosotrras.jpg">
+                    </div>
+                    <h3 class="product-name">Extra Protección Noche</h3>
+                    <p class="product-brand">Nosotras</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Toallas extra largas con alas para máxima protección nocturna.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="2">
+                    <div class="product-image-container">
+                        <img src="../public/assets/noss.jpg">
+                    </div>
+                    <h3 class="product-name">Natural Invisible</h3>
+                    <p class="product-brand">Nosotras</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Toallas ultra delgadas e invisibles con aloe vera y manzanilla.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SECCIÓN 2: PROTECTORES -->
+        <div class="section">
+            <h1 class="title">Protectores</h1>
+            
+            <p class="intro-text">
+                La menstruación es un proceso natural del ciclo reproductivo femenino, que ocurre cuando el revestimiento del útero se desprende y se expulsa a través de la vagina. Comienza en la pubertad y termina alrededor de la menopausia, siendo una señal de que no ha habido embarazo y preparando el cuerpo para uno en cada ciclo.
+            </p>
+
+            <h2 class="subtitle">Recomendados de Menstruación</h2>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="3">
+                    <div class="product-image-container">
+                        <img src="../public/assets/protectores.jpg">
+                    </div>
+                    <h3 class="product-name">Protectores Diarios Largos</h3>
+                    <p class="product-brand">Nosotras</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Protectores diarios extra largos con mayor protección y frescura.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SECCIÓN 3: COPA MENSTRUAL -->
+        <div class="section">
+            <h1 class="title">Copa menstrual</h1>
+            
+            <p class="intro-text">
+                La menstruación es un proceso natural del ciclo reproductivo femenino, que ocurre cuando el revestimiento del útero se desprende y se expulsa a través de la vagina. Comienza en la pubertad y termina alrededor de la menopausia, siendo una señal de que no ha habido embarazo y preparando el cuerpo para uno en cada ciclo.
+            </p>
+
+            <h2 class="subtitle">Recomendados de Menstruación</h2>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="4">
+                    <div class="product-image-container">
+                        <img src="../public/assets/copa.jpg">
+                    </div>
+                    <h3 class="product-name">Copa Menstrual Talla S</h3>
+                    <p class="product-brand">Organicup</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Copa menstrual reutilizable de silicona médica, ecológica y duradera.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="5">
+                    <div class="product-image-container">
+                        <img src="../public/assets/copas.jpg">
+                    </div>
+                    <h3 class="product-name">Guía de Uso Copa</h3>
+                    <p class="product-brand">Educativo</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Aprende sobre la anatomía y el uso correcto de la copa menstrual.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-message">
+             El periodo menstrual en el colegio puede ser un desafío pero con apoyo y comprensión se puede manejar con confianza 
+        </div>
+    </div>
+
+    <script src="menstruacion.js"></script>
+</body>
+</html>

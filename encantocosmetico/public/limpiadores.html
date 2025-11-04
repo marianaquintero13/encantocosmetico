@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encanto Cosmético - Limpiadores</title>
+  <link rel="stylesheet" href="css/limpiadores.css">
+</head>
+<body>
+  
+  <!-- Header -->
+    <header class="main-header">
+        <a href="main.html" class="logo">
+            <div class="logo-icon">
+                <img src="../public/assets/logo.png">
+            </div>
+            Encanto Cosmético
+        </a>
+        <nav id="mainNav">
+            <a href="main.html">Inicio</a>
+            <!-- Estos enlaces solo se mostrarán si hay sesión activa -->
+            <a href="menstruacion.html" class="auth-required" style="display: none;">Menstruación</a>
+            <a href="skincare.html" class="auth-required" style="display: none;">Skincare</a>
+            <a href="maquillaje.html" class="auth-required" style="display: none;">Maquillaje</a>
+            <a href="foro2.html" class="auth-required" style="display: none;">Foro</a>
+
+        </nav>
+        <div class="header-icons">
+            <button class="icon-btn">🔍</button>
+            <!-- Botones para usuarios NO autenticados -->
+            <a href="login.html" class="auth-btn secondary no-auth" id="loginBtn">Iniciar Sesión</a>
+            <a href="register.html" class="auth-btn no-auth" id="registerBtn">Registrarse</a>
+            <!-- Botón para usuarios autenticados -->
+            <a href="#" class="auth-btn auth-required" id="logoutBtn" style="display: none;" onclick="logout(event)">Cerrar Sesión</a>
+        </div>
+    </header>
+
+  <div class="content">
+    <h1>Limpiadores</h1>
+    <p>El skincare es clave para proteger y mantener la salud de la piel...</p>
+    <div class="products">
+      <img src="assets/limpiador1.jpg" alt="Producto 1">
+      <img src="assets/limpiador2.jpg" alt="Producto 2">
+      <img src="assets/limpiador3.jpg" alt="Producto 3">
+      <img src="assets/limpiador4.jpg" alt="Producto 4">
+    </div>
+    <a href="main.html" class="btn">Volver al Inicio</a>
+  </div>
+  <script src="js/limpiadores.js"></script>
+</body>
+</html>

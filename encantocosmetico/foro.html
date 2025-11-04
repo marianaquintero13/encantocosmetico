@@ -1,0 +1,900 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skincare y Maquillaje Recomendados</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Playfair+Display:wght@400;600;700;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 25%, #ffecd2 50%, #fcb69f 75%, #ff9a9e 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            min-height: 100vh;
+            padding: 40px 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .floating-flower {
+            position: fixed;
+            font-size: 30px;
+            opacity: 0.3;
+            animation: float 20s infinite ease-in-out;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .flower-1 { top: 10%; left: 10%; animation-delay: 0s; }
+        .flower-2 { top: 20%; right: 15%; animation-delay: 3s; }
+        .flower-3 { bottom: 15%; left: 20%; animation-delay: 6s; }
+        .flower-4 { bottom: 25%; right: 10%; animation-delay: 9s; }
+        .flower-5 { top: 50%; left: 5%; animation-delay: 12s; }
+        .flower-6 { top: 60%; right: 5%; animation-delay: 15s; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            25% { transform: translateY(-30px) rotate(5deg); }
+            50% { transform: translateY(-60px) rotate(-5deg); }
+            75% { transform: translateY(-30px) rotate(3deg); }
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.98) 0%, rgba(255, 240, 245, 0.98) 100%);
+            border-radius: 40px;
+            padding: 60px;
+            box-shadow: 
+                0 25px 80px rgba(255, 105, 180, 0.3),
+                0 0 0 1px rgba(255, 255, 255, 0.5) inset,
+                0 0 100px rgba(255, 182, 193, 0.2);
+            position: relative;
+            z-index: 10;
+            border: 3px solid rgba(255, 182, 193, 0.5);
+        }
+
+        .corner-decoration {
+            position: absolute;
+            font-size: 40px;
+            opacity: 0.4;
+            animation: pulse 3s ease-in-out infinite;
+        }
+
+        .corner-decoration.top-left { top: 20px; left: 20px; }
+        .corner-decoration.top-right { top: 20px; right: 20px; }
+        .corner-decoration.bottom-left { bottom: 20px; left: 20px; }
+        .corner-decoration.bottom-right { bottom: 20px; right: 20px; }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); opacity: 0.4; }
+            50% { transform: scale(1.1); opacity: 0.6; }
+        }
+
+        .section {
+            margin-bottom: 80px;
+        }
+
+        .section:last-of-type {
+            margin-bottom: 0;
+        }
+
+        .title {
+            text-align: center;
+            background: linear-gradient(135deg, #ff6b9d 0%, #c368ff 50%, #ff6b9d 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 68px;
+            font-weight: 800;
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 30px;
+            border: 4px solid;
+            border-image: linear-gradient(135deg, #ff6b9d, #c368ff, #ffc371) 1;
+            padding: 25px;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #fff 0%, #ffe5f1 100%);
+            -webkit-text-fill-color: #ff6b9d;
+            text-shadow: 2px 2px 4px rgba(255, 107, 157, 0.2);
+            position: relative;
+            animation: titleGlow 3s ease-in-out infinite;
+            letter-spacing: 3px;
+        }
+
+        @keyframes titleGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(255, 107, 157, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(255, 107, 157, 0.5); }
+        }
+
+        .intro-text {
+            color: #2d2d2d;
+            font-size: 17px;
+            line-height: 2;
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #fff5f8 0%, #ffe5f1 100%);
+            border-radius: 20px;
+            border: 3px solid #ff6b9d;
+            box-shadow: 0 5px 20px rgba(255, 107, 157, 0.1);
+            font-weight: 500;
+        }
+
+        .subtitle {
+            text-align: center;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 36px;
+            margin-bottom: 50px;
+            font-style: italic;
+            font-weight: 700;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 2px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .product-card {
+            background: linear-gradient(135deg, #ffffff 0%, #fff8fb 100%);
+            border-radius: 30px;
+            padding: 30px;
+            box-shadow: 0 15px 40px rgba(255, 107, 157, 0.2);
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            border: 3px solid rgba(255, 182, 193, 0.3);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .product-card::before {
+            content: '✨';
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 30px;
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-15px) scale(1.05);
+            box-shadow: 0 25px 60px rgba(255, 107, 157, 0.4);
+            border-color: #ff6b9d;
+        }
+
+        .product-card:hover::before {
+            opacity: 1;
+            transform: rotate(360deg);
+        }
+
+        .product-image-container {
+            width: 100%;
+            height: 280px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            background: linear-gradient(135deg, #ffe5f1 0%, #ffd4e5 100%);
+            border-radius: 20px;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-image-container::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            animation: shine 3s infinite;
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) translateY(100%) rotate(45deg); }
+        }
+
+        .product-image {
+            max-width: 100%;
+            max-height: 240px;
+            object-fit: contain;
+            filter: drop-shadow(0 10px 20px rgba(255, 107, 157, 0.2));
+            transition: transform 0.4s ease;
+            position: relative;
+            z-index: 1;
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .product-name {
+            text-align: center;
+            font-size: 20px;
+            font-weight: 700;
+            color: #ff6b9d;
+            margin-bottom: 10px;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .product-brand {
+            text-align: center;
+            font-size: 16px;
+            color: #888;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .product-rating {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .star {
+            color: #ffd700;
+            filter: drop-shadow(0 2px 4px rgba(255, 215, 0, 0.3));
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .star:hover {
+            transform: scale(1.2) rotate(15deg);
+        }
+
+        .star.empty {
+            color: #ddd;
+        }
+
+        .product-description {
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ff6b9d, transparent);
+            margin: 60px 0;
+            border-radius: 10px;
+        }
+
+        .footer-message {
+            text-align: center;
+            background: linear-gradient(135deg, #ff6b9d 0%, #c368ff 50%, #ffc371 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 26px;
+            line-height: 1.8;
+            margin-top: 50px;
+            padding: 40px;
+            background: linear-gradient(135deg, #fff 0%, #ffe5f1 50%, #ffd4e5 100%);
+            -webkit-text-fill-color: #ff6b9d;
+            border-radius: 30px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+            box-shadow: 
+                0 20px 60px rgba(255, 107, 157, 0.3),
+                0 0 0 3px rgba(255, 182, 193, 0.3) inset;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-message::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+            animation: shine 3s infinite;
+        }
+
+        .hearts-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 5;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 20px;
+            opacity: 0;
+            animation: floatHeart 10s infinite ease-in-out;
+        }
+
+        @keyframes floatHeart {
+            0% {
+                opacity: 0;
+                transform: translateY(100vh) rotate(0deg);
+            }
+            10% {
+                opacity: 0.7;
+            }
+            90% {
+                opacity: 0.7;
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-100px) rotate(360deg);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .title {
+                font-size: 42px;
+                padding: 20px;
+            }
+
+            .subtitle {
+                font-size: 26px;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-message {
+                font-size: 18px;
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-flower flower-1">🌸</div>
+    <div class="floating-flower flower-2">🌺</div>
+    <div class="floating-flower flower-3">🌸</div>
+    <div class="floating-flower flower-4">🌺</div>
+    <div class="floating-flower flower-5">🌸</div>
+    <div class="floating-flower flower-6">🌺</div>
+
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <div class="container">
+        <div class="corner-decoration top-left">🌸</div>
+        <div class="corner-decoration top-right">💕</div>
+        <div class="corner-decoration bottom-left">✨</div>
+        <div class="corner-decoration bottom-right">🌺</div>
+
+        <!-- SECCIÓN 1: LIMPIADORES -->
+        <div class="section">
+            <h1 class="title">Limpiadores</h1>
+            
+            <p class="intro-text">
+                El skincare es clave para proteger y mantener la salud de la piel. Para lograrlo, es fundamental seguir una rutina diaria adecuada al tipo de piel, usar los productos correctos y adoptar hábitos de vida saludables como una buena alimentación, evitar el tabaco, usar protector solar y controlar el estrés.
+            </p>
+
+            <h2 class="subtitle">Recomendados de skincare</h2>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="1">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?w=400&h=400&fit=crop" alt="Ducray Keracnyl" class="product-image">
+                    </div>
+                    <h3 class="product-name">Keracnyl Gel Limpiador</h3>
+                    <p class="product-brand">Ducray</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Gel limpiador purificante para pieles grasas y con tendencia acneica.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="2">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&h=400&fit=crop" alt="Bioderma Sensibio" class="product-image">
+                    </div>
+                    <h3 class="product-name">Sensibio H2O</h3>
+                    <p class="product-brand">Bioderma</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Agua micelar desmaquillante para pieles sensibles.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="3">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&h=400&fit=crop" alt="CeraVe Limpiador" class="product-image">
+                    </div>
+                    <h3 class="product-name">Limpiador Hidratante</h3>
+                    <p class="product-brand">CeraVe</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Limpiador facial con ceramidas y ácido hialurónico.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SECCIÓN 2: HIDRATANTES -->
+        <div class="section">
+            <h1 class="title">Hidratantes</h1>
+            
+            <p class="intro-text">
+                El skincare es clave para proteger y mantener la salud de la piel. Para lograrlo, es fundamental seguir una rutina diaria adecuada al tipo de piel, usar los productos correctos y adoptar hábitos de vida saludables como una buena alimentación, evitar el tabaco, usar protector solar y controlar el estrés.
+            </p>
+
+            <h2 class="subtitle">Recomendados de skincare</h2>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="4">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?w=400&h=400&fit=crop" alt="CeraVe Hidratante" class="product-image">
+                    </div>
+                    <h3 class="product-name">Crema Hidratante Facial</h3>
+                    <p class="product-brand">CeraVe</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Crema hidratante con ceramidas y ácido hialurónico.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="5">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1571875257727-256c39da42af?w=400&h=400&fit=crop" alt="Neutrogena Hydro Boost" class="product-image">
+                    </div>
+                    <h3 class="product-name">Hydro Boost Water Gel</h3>
+                    <p class="product-brand">Neutrogena</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Gel-crema ultra ligero con ácido hialurónico.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="6">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1570554886111-e80fcca6a029?w=400&h=400&fit=crop" alt="Avène Hydrance" class="product-image">
+                    </div>
+                    <h3 class="product-name">Hydrance UV Ligera</h3>
+                    <p class="product-brand">Avène</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Emulsión hidratante con protección solar SPF 30.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SECCIÓN 3: MASCARILLAS -->
+        <div class="section">
+            <h1 class="title">Mascarillas</h1>
+            
+            <p class="intro-text">
+                El skincare es clave para proteger y mantener la salud de la piel. Para lograrlo, es fundamental seguir una rutina diaria adecuada al tipo de piel, usar los productos correctos y adoptar hábitos de vida saludables como una buena alimentación, evitar el tabaco, usar protector solar y controlar el estrés.
+            </p>
+
+            <h2 class="subtitle">Recomendados de skincare</h2>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="7">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400&h=400&fit=crop" alt="Genomask" class="product-image">
+                    </div>
+                    <h3 class="product-name">Mascarilla Revitalizante</h3>
+                    <p class="product-brand">Genomask</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Mascarilla facial intensiva que revitaliza la piel.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="8">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400&h=400&fit=crop" alt="Acnelan" class="product-image">
+                    </div>
+                    <h3 class="product-name">Mascarilla Purificante</h3>
+                    <p class="product-brand">Acnelan</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Tratamiento intensivo para pieles con acné.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="9">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?w=400&h=400&fit=crop" alt="Sulwhasoo" class="product-image">
+                    </div>
+                    <h3 class="product-name">Overnight Vitalizing Mask</h3>
+                    <p class="product-brand">Sulwhasoo</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Mascarilla de noche que rejuvenece la piel.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SECCIÓN 4: BASES -->
+        <div class="section">
+            <h1 class="title">Bases</h1>
+            
+            <p class="intro-text">
+                El uso de maquillaje en el colegio es un tema complejo que debe equilibrar la autoexpresión con las normas escolares y sociales. Aunque puede mejorar la autoestima, también puede generar presiones, por lo que es clave encontrar un punto medio entre la libertad individual y el respeto al entorno académico.
+            </p>
+
+            <h2 class="subtitle">Recomendados de maquillaje</h2>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="10">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=400&h=400&fit=crop" alt="Base líquida" class="product-image">
+                    </div>
+                    <h3 class="product-name">Base Líquida HD</h3>
+                    <p class="product-brand">Maybelline</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Base de cobertura media a completa con acabado natural.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="11">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=400&h=400&fit=crop" alt="Base en polvo" class="product-image">
+                    </div>
+                    <h3 class="product-name">Mineral Foundation</h3>
+                    <p class="product-brand">bareMinerals</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Base mineral ligera con acabado mate natural.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="12">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&h=400&fit=crop" alt="Base cushion" class="product-image">
+                    </div>
+                    <h3 class="product-name">Cushion Compact</h3>
+                    <p class="product-brand">MISSHA</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Base en cushion con acabado luminoso y protección solar.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SECCIÓN 5: CORRECTORES -->
+        <div class="section">
+            <h1 class="title">Correctores</h1>
+            
+            <p class="intro-text">
+                El uso de maquillaje en el colegio es un tema complejo que debe equilibrar la autoexpresión con las normas escolares y sociales. Aunque puede mejorar la autoestima, también puede generar presiones, por lo que es clave encontrar un punto medio entre la libertad individual y el respeto al entorno académico.
+            </p>
+
+            <h2 class="subtitle">Recomendados de maquillaje</h2>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="13">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1631214524020-7e18db4a8b67?w=400&h=400&fit=crop" alt="Corrector líquido" class="product-image">
+                    </div>
+                    <h3 class="product-name">Shape Tape Corrector</h3>
+                    <p class="product-brand">Tarte</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Corrector de alta cobertura para ojeras y manchas.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="14">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1625191423550-62af0ff6a90b?w=400&h=400&fit=crop" alt="Corrector crema" class="product-image">
+                    </div>
+                    <h3 class="product-name">Radiant Creamy Corrector</h3>
+                    <p class="product-brand">NARS</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Corrector cremoso con acabado luminoso natural.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- SECCIÓN 6: LABIALES -->
+        <div class="section">
+            <h1 class="title">Labiales</h1>
+            
+            <p class="intro-text">
+                El uso de maquillaje en el colegio es un tema complejo que debe equilibrar la autoexpresión con las normas escolares y sociales. Aunque puede mejorar la autoestima, también puede generar presiones, por lo que es clave encontrar un punto medio entre la libertad individual y el respeto al entorno académico.
+            </p>
+
+            <h2 class="subtitle">Recomendados de maquillaje</h2>
+
+            <div class="products-grid">
+                <div class="product-card" data-product="15">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=400&h=400&fit=crop" alt="Labial mate" class="product-image">
+                    </div>
+                    <h3 class="product-name">Velvet Matte Lipstick</h3>
+                    <p class="product-brand">Charlotte Tilbury</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Labial mate aterciopelado con larga duración.
+                    </p>
+                </div>
+
+                <div class="product-card" data-product="16">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1615397349754-cfa2066a298e?w=400&h=400&fit=crop" alt="Gloss labial" class="product-image">
+                    </div>
+                    <h3 class="product-name">Lip Gloss Set</h3>
+                    <p class="product-brand">Romand</p>
+                    <div class="product-rating" data-rating="0">
+                        <span class="star empty" data-value="1">★</span>
+                        <span class="star empty" data-value="2">★</span>
+                        <span class="star empty" data-value="3">★</span>
+                        <span class="star empty" data-value="4">★</span>
+                        <span class="star empty" data-value="5">★</span>
+                    </div>
+                    <p class="product-description">
+                        Set de glosses hidratantes con acabado brillante.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-message">
+            🌟 El maquillaje en el colegio debe ser sencillo para que tu talento y personalidad brillen más que cualquier producto 🌟
+        </div>
+    </div>
+
+    <script>
+        const productCards = document.querySelectorAll('.product-card');
+
+        productCards.forEach(card => {
+            const ratingContainer = card.querySelector('.product-rating');
+            const stars = ratingContainer.querySelectorAll('.star');
+            let currentRating = 0;
+
+            stars.forEach(star => {
+                star.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const value = parseInt(this.getAttribute('data-value'));
+                    currentRating = value;
+                    updateStars(stars, value);
+                    createHeartBurst(this);
+                });
+
+                star.addEventListener('mouseenter', function() {
+                    const value = parseInt(this.getAttribute('data-value'));
+                    highlightStars(stars, value);
+                });
+            });
+
+            ratingContainer.addEventListener('mouseleave', function() {
+                updateStars(stars, currentRating);
+            });
+        });
+
+        function highlightStars(stars, rating) {
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.classList.remove('empty');
+                } else {
+                    star.classList.add('empty');
+                }
+            });
+        }
+
+        function updateStars(stars, rating) {
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.classList.remove('empty');
+                } else {
+                    star.classList.add('empty');
+                }
+            });
+        }
+
+        function createHeartBurst(element) {
+            const rect = element.getBoundingClientRect();
+            const hearts = ['💕', '💖', '💗', '💓', '💝', '✨'];
+            
+            for (let i = 0; i < 6; i++) {
+                const heart = document.createElement('div');
+                heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];
+                heart.style.position = 'fixed';
+                heart.style.left = rect.left + rect.width / 2 + 'px';
+                heart.style.top = rect.top + rect.height / 2 + 'px';
+                heart.style.fontSize = '20px';
+                heart.style.pointerEvents = 'none';
+                heart.style.zIndex = '1000';
+                
+                document.body.appendChild(heart);
+                
+                const angle = (Math.PI * 2 * i) / 6;
+                const velocity = 80;
+                const vx = Math.cos(angle) * velocity;
+                const vy = Math.sin(angle) * velocity;
+                
+                let posX = 0;
+                let posY = 0;
+                let opacity = 1;
+                
+                const animate = () => {
+                    posX += vx * 0.016;
+                    posY += vy * 0.016;
+                    opacity -= 0.02;
+                    
+                    heart.style.transform = `translate(${posX}px, ${posY}px)`;
+                    heart.style.opacity = opacity;
+                    
+                    if (opacity > 0) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        heart.remove();
+                    }
+                };
+                
+                animate();
+            }
+        }
+
+        function createFloatingHeart() {
+            const heartsContainer = document.getElementById('heartsContainer');
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.textContent = ['💕', '💖', '💗', '💓', '💝'][Math.floor(Math.random() * 5)];
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = (Math.random() * 5 + 8) + 's';
+            heart.style.animationDelay = Math.random() * 5 + 's';
+            
+            heartsContainer.appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 15000);
+        }
+
+        setInterval(createFloatingHeart, 2000);
+        
+        for (let i = 0; i < 5; i++) {
+            setTimeout(createFloatingHeart, i * 400);
+        }
+    </script>
+</body>
+</html>
+
+
+
+
